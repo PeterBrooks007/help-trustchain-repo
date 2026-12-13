@@ -38,9 +38,9 @@ const io = new Server(server, {
   cors: {
     origin: [
       "http://localhost:5173",
-      "https://help-oncryptochain.live",
-      "https://www.help-oncryptochain.live",
-      "https://support.help-oncryptochain.live",
+      "https://help-trustchain.live",
+      "https://www.help-trustchain.live",
+      "https://support.help-trustchain.live",
     ],
     methods: ["GET", "POST"],
   },
@@ -53,10 +53,10 @@ app.use(
   cors({
     origin: [
       // "http://localhost:3000",
-      "https://help-oncryptochain.live",
-      "https://www.help-oncryptochain.live",
+      "https://help-trustchain.live",
+      "https://www.help-trustchain.live",
       "http://localhost:5173",
-      "https://support.help-oncryptochain.live",
+      "https://support.help-trustchain.live",
     ],
     credentials: true,
   }),
@@ -87,7 +87,7 @@ app.get("/", (req, res) => {
 
 //Error Middleware
 app.use(errorHandler);
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PORT || 5002;
 
 mongoose
   .connect(process.env.MONGO_URI)
