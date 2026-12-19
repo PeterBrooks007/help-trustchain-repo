@@ -17,7 +17,7 @@ const adminGeneralEmailTemplate = (name, introMessage) => {
 
         }
     };
-    return email;
+    return email; 
   };
  
   
